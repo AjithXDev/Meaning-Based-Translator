@@ -1,0 +1,7 @@
+streamlit
+langchain
+langchain-qdrant
+langchain-ollama
+qdrant-client
+groq
+python-dotenv

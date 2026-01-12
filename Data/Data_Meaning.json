@@ -1,0 +1,592 @@
+[
+  {
+    "sentence": "He is very sharp",
+    "direct_translation": "அவர் மிகவும் கூர்மையானவர்",
+    "correct_translation": "அவர் மிகவும் புத்திசாலி",
+    "actual_meaning": "He is very intelligent and quick to understand",
+    "context_explanation": "Refers to mental ability, not physical sharpness.",
+    "simple_version": "He is smart"
+  },
+  {
+    "sentence": "She broke down",
+    "direct_translation": "அவள் உடைந்தாள்",
+    "correct_translation": "அவள் மனதளவில் சோர்ந்து போனாள்",
+    "actual_meaning": "She became emotionally weak",
+    "context_explanation": "Means emotional collapse, not physical breaking.",
+    "simple_version": "She became very sad"
+  },
+  {
+    "sentence": "He gave up on the system",
+    "direct_translation": "அவர் அந்த அமைப்பை கைவிட்டார்",
+    "correct_translation": "அவருக்கு அந்த அமைப்பின் மீது நம்பிக்கை போய்விட்டது",
+    "actual_meaning": "He lost trust in the system",
+    "context_explanation": "Belief is lost, not physically leaving.",
+    "simple_version": "He stopped trusting it"
+  },
+  {
+    "sentence": "She is under the weather",
+    "direct_translation": "அவள் வானிலையின் கீழ் இருக்கிறாள்",
+    "correct_translation": "அவள் உடம்பு சரியில்லை",
+    "actual_meaning": "She is not feeling well",
+    "context_explanation": "Common idiom for sickness.",
+    "simple_version": "She is sick"
+  },
+  {
+    "sentence": "He lost his cool",
+    "direct_translation": "அவர் தனது குளிர்ச்சியை இழந்தார்",
+    "correct_translation": "அவர் கோபமடைந்தார்",
+    "actual_meaning": "He became angry",
+    "context_explanation": "Refers to temper, not temperature.",
+    "simple_version": "He got angry"
+  },
+  {
+    "sentence": "She stood her ground",
+    "direct_translation": "அவள் தன் நிலத்தில் நின்றாள்",
+    "correct_translation": "அவள் தன் முடிவை மாற்றவில்லை",
+    "actual_meaning": "She did not change her decision",
+    "context_explanation": "Mental firmness, not physical standing.",
+    "simple_version": "She stayed firm"
+  },
+  {
+    "sentence": "He is in hot water",
+    "direct_translation": "அவர் சூடான நீரில் இருக்கிறார்",
+    "correct_translation": "அவர் சிக்கலில் உள்ளார்",
+    "actual_meaning": "He is in trouble",
+    "context_explanation": "Idiomatic expression for difficulty.",
+    "simple_version": "He is in trouble"
+  },
+  {
+    "sentence": "She has a big heart",
+    "direct_translation": "அவளுக்கு பெரிய இதயம் உள்ளது",
+    "correct_translation": "அவள் மிகவும் நல்ல மனம் கொண்டவர்",
+    "actual_meaning": "She is kind and generous",
+    "context_explanation": "Describes personality, not organ size.",
+    "simple_version": "She is kind"
+  },
+  {
+    "sentence": "He burned out",
+    "direct_translation": "அவர் எரிந்து போனார்",
+    "correct_translation": "அவர் மனதளவில் மிகவும் சோர்ந்து போனார்",
+    "actual_meaning": "He became mentally exhausted",
+    "context_explanation": "Mental fatigue due to stress.",
+    "simple_version": "He is exhausted"
+  },
+  {
+    "sentence": "She let it sink in",
+    "direct_translation": "அவள் அதை மூழ்கவிட்டாள்",
+    "correct_translation": "அவள் அதை புரிந்து கொள்ள நேரம் எடுத்துக்கொண்டாள்",
+    "actual_meaning": "She took time to understand",
+    "context_explanation": "Mental processing of information.",
+    "simple_version": "She thought deeply"
+  },
+
+  {
+    "sentence": "He is walking on thin ice",
+    "direct_translation": "அவர் மெல்லிய பனியில் நடக்கிறார்",
+    "correct_translation": "அவர் ஆபத்தான நிலைமையில் இருக்கிறார்",
+    "actual_meaning": "He is taking a big risk",
+    "context_explanation": "Means risky situation.",
+    "simple_version": "He is taking a risk"
+  },
+  {
+    "sentence": "She spilled the beans",
+    "direct_translation": "அவள் பீன்ஸை சிந்தினாள்",
+    "correct_translation": "அவள் ரகசியத்தை சொல்லிவிட்டாள்",
+    "actual_meaning": "She revealed a secret",
+    "context_explanation": "Idiomatic phrase for revealing information.",
+    "simple_version": "She told the secret"
+  },
+  {
+    "sentence": "He hit the nail on the head",
+    "direct_translation": "அவர் ஆணியை தலையில் அடித்தார்",
+    "correct_translation": "அவர் சரியான விஷயத்தை சொன்னார்",
+    "actual_meaning": "He said the exact right thing",
+    "context_explanation": "Means accuracy in understanding.",
+    "simple_version": "He was correct"
+  },
+  {
+    "sentence": "She kept him at arm’s length",
+    "direct_translation": "அவள் அவரை கை நீளத்தில் வைத்தாள்",
+    "correct_translation": "அவள் அவருடன் நெருக்கம் வைத்துக்கொள்ளவில்லை",
+    "actual_meaning": "She avoided close relationship",
+    "context_explanation": "Emotional distance, not physical.",
+    "simple_version": "She avoided him"
+  },
+  {
+    "sentence": "He has cold feet",
+    "direct_translation": "அவருக்கு குளிர்ந்த கால்கள் உள்ளன",
+    "correct_translation": "அவருக்கு பயம் வந்துவிட்டது",
+    "actual_meaning": "He became nervous or scared",
+    "context_explanation": "Fear before action.",
+    "simple_version": "He is scared"
+  },
+  {
+    "sentence": "She read between the lines",
+    "direct_translation": "அவள் வரிகளுக்கு இடையில் வாசித்தாள்",
+    "correct_translation": "அவள் மறைமுக அர்த்தத்தை புரிந்துகொண்டாள்",
+    "actual_meaning": "She understood the hidden meaning",
+    "context_explanation": "Understanding implied meaning.",
+    "simple_version": "She understood deeply"
+  },
+  {
+    "sentence": "He went the extra mile",
+    "direct_translation": "அவர் கூடுதல் மைல் சென்றார்",
+    "correct_translation": "அவர் எதிர்பார்ப்பை விட அதிகமாக முயற்சி செய்தார்",
+    "actual_meaning": "He put in extra effort",
+    "context_explanation": "Extra effort beyond expectation.",
+    "simple_version": "He worked harder"
+  },
+  {
+    "sentence": "She turned a blind eye",
+    "direct_translation": "அவள் குருட்டுக் கண் திருப்பினாள்",
+    "correct_translation": "அவள் தெரிந்தே அதை புறக்கணித்தாள்",
+    "actual_meaning": "She ignored it intentionally",
+    "context_explanation": "Ignoring knowingly.",
+    "simple_version": "She ignored it"
+  },
+  {
+    "sentence": "He is all ears",
+    "direct_translation": "அவர் முழுவதும் காதுகள்",
+    "correct_translation": "அவர் முழு கவனத்துடன் கேட்கிறார்",
+    "actual_meaning": "He is listening carefully",
+    "context_explanation": "Means full attention.",
+    "simple_version": "He is listening"
+  },
+  {
+    "sentence": "She broke the ice",
+    "direct_translation": "அவள் பனியை உடைத்தாள்",
+    "correct_translation": "அவள் அனைவரையும் நிம்மதியாக உணர வைத்தாள்",
+    "actual_meaning": "She made people comfortable",
+    "context_explanation": "Reducing awkwardness.",
+    "simple_version": "She started conversation"
+  },
+  {
+    "sentence": "He is on cloud nine",
+    "direct_translation": "அவர் ஒன்பதாம் மேகத்தில் இருக்கிறார்",
+    "correct_translation": "அவர் மிகவும் மகிழ்ச்சியாக இருக்கிறார்",
+    "actual_meaning": "He is extremely happy",
+    "context_explanation": "Very joyful emotional state",
+    "simple_version": "He is very happy"
+  },
+  {
+    "sentence": "She lost her spark",
+    "direct_translation": "அவள் தன் மின்னலை இழந்தாள்",
+    "correct_translation": "அவள் தனது ஆர்வத்தை இழந்துவிட்டாள்",
+    "actual_meaning": "She lost enthusiasm",
+    "simple_version": "She lost interest"
+  },
+  {
+    "sentence": "He kept his word",
+    "direct_translation": "அவர் தன் வார்த்தையை வைத்தார்",
+    "correct_translation": "அவர் கொடுத்த வாக்குறுதியை காத்தார்",
+    "actual_meaning": "He did what he promised",
+    "simple_version": "He kept his promise"
+  },
+  {
+    "sentence": "She is tied up",
+    "direct_translation": "அவள் கட்டப்பட்டிருக்கிறாள்",
+    "correct_translation": "அவள் இப்போது மிகவும் பிஸியாக இருக்கிறாள்",
+    "actual_meaning": "She is busy",
+    "simple_version": "She is busy"
+  },
+  {
+    "sentence": "He saw red",
+    "direct_translation": "அவர் சிவப்பை பார்த்தார்",
+    "correct_translation": "அவர் கடுமையாக கோபமடைந்தார்",
+    "actual_meaning": "He became very angry",
+    "simple_version": "He got furious"
+  },
+  {
+    "sentence": "She has her hands full",
+    "direct_translation": "அவளுடைய கைகள் நிரம்பி உள்ளன",
+    "correct_translation": "அவளுக்கு நிறைய பொறுப்புகள் உள்ளன",
+    "actual_meaning": "She has many responsibilities",
+    "simple_version": "She is very busy"
+  },
+  {
+    "sentence": "He bit his tongue",
+    "direct_translation": "அவர் தன் நாவை கடித்தார்",
+    "correct_translation": "அவர் பேசாமல் தன்னை கட்டுப்படுத்தினார்",
+    "actual_meaning": "He stopped himself from speaking",
+    "simple_version": "He stayed quiet"
+  },
+  {
+    "sentence": "She went cold",
+    "direct_translation": "அவள் குளிர்ந்தாள்",
+    "correct_translation": "அவள் உணர்ச்சிப்பூர்வமாக தூரமாயிற்று",
+    "actual_meaning": "She became emotionally distant",
+    "simple_version": "She became distant"
+  },
+  {
+    "sentence": "He hit a dead end",
+    "direct_translation": "அவர் இறந்த முடிவை அடைந்தார்",
+    "correct_translation": "அவருக்கு எந்த வழியும் தெரியவில்லை",
+    "actual_meaning": "He found no solution",
+    "simple_version": "He had no options"
+  },
+  {
+    "sentence": "She let him down",
+    "direct_translation": "அவள் அவரை கீழே விட்டாள்",
+    "correct_translation": "அவள் அவரை ஏமாற்றினாள்",
+    "actual_meaning": "She disappointed him",
+    "simple_version": "She disappointed him"
+  },
+  {
+    "sentence": "He is in two minds",
+    "direct_translation": "அவர் இரண்டு மனங்களில் இருக்கிறார்",
+    "correct_translation": "அவர் என்ன செய்வது என்று குழப்பத்தில் உள்ளார்",
+    "actual_meaning": "He is confused",
+    "simple_version": "He is confused"
+  },
+  {
+    "sentence": "She stood out",
+    "direct_translation": "அவள் வெளியே நின்றாள்",
+    "correct_translation": "அவள் மற்றவர்களிடமிருந்து தனித்துவமாகத் தோன்றினாள்",
+    "actual_meaning": "She was noticeable",
+    "simple_version": "She was special"
+  },
+  {
+    "sentence": "He drew the line",
+    "direct_translation": "அவர் கோடு இழுத்தார்",
+    "correct_translation": "அவர் ஒரு தெளிவான எல்லையை நிர்ணயித்தார்",
+    "actual_meaning": "He set a clear limit",
+    "simple_version": "He set limits"
+  },
+  {
+    "sentence": "She went silent",
+    "direct_translation": "அவள் அமைதியானாள்",
+    "correct_translation": "அவள் பேசுவதை நிறுத்திவிட்டாள்",
+    "actual_meaning": "She stopped communicating",
+    "simple_version": "She became quiet"
+  },
+  {
+    "sentence": "He cracked under pressure",
+    "direct_translation": "அவர் அழுத்தத்தில் உடைந்தார்",
+    "correct_translation": "அவர் அழுத்தத்தை சமாளிக்க முடியாமல் போனார்",
+    "actual_meaning": "He couldn’t handle stress",
+    "simple_version": "He couldn’t manage stress"
+  },
+  {
+    "sentence": "She followed her heart",
+    "direct_translation": "அவள் தன் இதயத்தை பின்தொடர்ந்தாள்",
+    "correct_translation": "அவள் தன் உணர்ச்சியைப் பின்பற்றி முடிவு செய்தாள்",
+    "actual_meaning": "She chose emotionally",
+    "simple_version": "She chose emotionally"
+  },
+  {
+    "sentence": "He missed the point",
+    "direct_translation": "அவர் புள்ளியை தவறினார்",
+    "correct_translation": "அவர் முக்கியமான விஷயத்தை புரிந்துகொள்ளவில்லை",
+    "actual_meaning": "He didn’t understand",
+    "simple_version": "He didn’t get it"
+  },
+  {
+    "sentence": "She opened up",
+    "direct_translation": "அவள் திறந்தாள்",
+    "correct_translation": "அவள் தனது உணர்ச்சிகளை பகிர்ந்துகொண்டாள்",
+    "actual_meaning": "She shared her feelings",
+    "simple_version": "She shared feelings"
+  },
+  {
+    "sentence": "He backed out",
+    "direct_translation": "அவர் பின்வாங்கினார்",
+    "correct_translation": "அவர் எடுத்த முடிவிலிருந்து விலகிவிட்டார்",
+    "actual_meaning": "He withdrew from commitment",
+    "simple_version": "He quit"
+  },
+  {
+    "sentence": "She kept it together",
+    "direct_translation": "அவள் ஒன்றாக வைத்தாள்",
+    "correct_translation": "அவள் தன்னை அமைதியாக கட்டுப்படுத்திக் கொண்டாள்",
+    "actual_meaning": "She stayed calm",
+    "simple_version": "She stayed calm"
+  },
+  {
+    "sentence": "He crossed the line",
+    "direct_translation": "அவர் கோட்டை கடந்தார்",
+    "correct_translation": "அவர் வரம்பை மீறி நடந்தார்",
+    "actual_meaning": "He behaved inappropriately",
+    "simple_version": "He went too far"
+  },
+  {
+    "sentence": "She bottled it up",
+    "direct_translation": "அவள் பாட்டிலில் அடைத்தாள்",
+    "correct_translation": "அவள் தனது உணர்ச்சிகளை உள்ளுக்குள் வைத்துக்கொண்டாள்",
+    "actual_meaning": "She hid her emotions",
+    "simple_version": "She hid feelings"
+  },
+  {
+    "sentence": "He took it personally",
+    "direct_translation": "அவர் தனிப்பட்டதாக எடுத்தார்",
+    "correct_translation": "அவர் அதை தனக்கு எதிரானதாக நினைத்தார்",
+    "actual_meaning": "He felt hurt",
+    "simple_version": "He felt hurt"
+  },
+  {
+    "sentence": "She found her footing",
+    "direct_translation": "அவள் தன் காலடியை கண்டாள்",
+    "correct_translation": "அவள் தன்னம்பிக்கையுடன் நிலைபெற்றாள்",
+    "actual_meaning": "She became confident",
+    "simple_version": "She became confident"
+  },
+  {
+    "sentence": "He shut down",
+    "direct_translation": "அவர் மூடப்பட்டார்",
+    "correct_translation": "அவர் உணர்ச்சிப்பூர்வமாக பதிலளிக்காமல் இருந்தார்",
+    "actual_meaning": "He stopped responding emotionally",
+    "simple_version": "He became distant"
+  },
+  {
+    "sentence": "She stayed true to herself",
+    "direct_translation": "அவள் தன்னிடம் உண்மையாக இருந்தாள்",
+    "correct_translation": "அவள் பிறருக்காக தன்னை மாற்றிக்கொள்ளவில்லை",
+    "actual_meaning": "She didn’t change for others",
+    "simple_version": "She stayed herself"
+  },
+  {
+    "sentence": "He lost his way",
+    "direct_translation": "அவர் தன் வழியை இழந்தார்",
+    "correct_translation": "அவர் வாழ்க்கையில் திசை தெரியாமல் இருந்தார்",
+    "actual_meaning": "He lost direction in life",
+    "simple_version": "He felt lost"
+  },
+  {
+    "sentence": "She let go",
+    "direct_translation": "அவள் விட்டுவிட்டாள்",
+    "correct_translation": "அவள் மனதளவில் விடுபட்டு முன்னேறினாள்",
+    "actual_meaning": "She stopped holding on emotionally",
+    "simple_version": "She moved on"
+  },
+  {
+    "sentence": "He stayed low-key",
+    "direct_translation": "அவர் தாழ்வாக இருந்தார்",
+    "correct_translation": "அவர் கவனத்திற்கு வராமல் அமைதியாக இருந்தார்",
+    "actual_meaning": "He avoided attention",
+    "simple_version": "He stayed quiet"
+  },
+  {
+    "sentence": "He burned his bridges",
+    "direct_translation": "அவர் தன் பாலங்களை எரித்தார்",
+    "correct_translation": "அவர் எதிர்கால வாய்ப்புகளைத் தானே அழித்துக் கொண்டார்",
+    "actual_meaning": "He destroyed future opportunities",
+    "simple_version": "He ruined future chances"
+  },
+  {
+    "sentence": "She is walking on eggshells",
+    "direct_translation": "அவள் முட்டை ஓடுகளில் நடக்கிறாள்",
+    "correct_translation": "அவள் மிகவும் கவனமாக நடந்து கொள்கிறாள்",
+    "actual_meaning": "She is being very careful",
+    "simple_version": "She is very careful"
+  },
+  {
+    "sentence": "He dropped the ball",
+    "direct_translation": "அவர் பந்தை கீழே விட்டார்",
+    "correct_translation": "அவர் பெரிய தவறு செய்துவிட்டார்",
+    "actual_meaning": "He made a serious mistake",
+    "simple_version": "He messed up"
+  },
+  {
+    "sentence": "She hit the roof",
+    "direct_translation": "அவள் கூரையை அடித்தாள்",
+    "correct_translation": "அவள் கடுமையாக கோபமடைந்தாள்",
+    "actual_meaning": "She became extremely angry",
+    "simple_version": "She got furious"
+  },
+  {
+    "sentence": "He is on thin ice",
+    "direct_translation": "அவர் மெல்லிய பனியில் இருக்கிறார்",
+    "correct_translation": "அவர் ஆபத்தான நிலையில் இருக்கிறார்",
+    "actual_meaning": "He is in a risky situation",
+    "simple_version": "He is in danger"
+  },
+  {
+    "sentence": "She kept him at arm’s length",
+    "direct_translation": "அவள் அவரை கையின் நீளத்தில் வைத்தாள்",
+    "correct_translation": "அவள் அவருடன் நெருக்கம் வைக்கவில்லை",
+    "actual_meaning": "She avoided emotional closeness",
+    "simple_version": "She kept distance"
+  },
+  {
+    "sentence": "He lost face",
+    "direct_translation": "அவர் முகத்தை இழந்தார்",
+    "correct_translation": "அவர் அவமானப்பட்டார்",
+    "actual_meaning": "He was embarrassed",
+    "simple_version": "He felt ashamed"
+  },
+  {
+    "sentence": "She read between the lines",
+    "direct_translation": "அவள் வரிகளுக்கிடையில் படித்தாள்",
+    "correct_translation": "அவள் மறைமுகமான அர்த்தத்தை புரிந்துகொண்டாள்",
+    "actual_meaning": "She understood the hidden meaning",
+    "simple_version": "She understood deeply"
+  },
+  {
+    "sentence": "He went out on a limb",
+    "direct_translation": "அவர் கிளையில் வெளியே சென்றார்",
+    "correct_translation": "அவர் ஆபத்தை ஏற்றுக்கொண்டார்",
+    "actual_meaning": "He took a risk",
+    "simple_version": "He took a risk"
+  },
+  {
+    "sentence": "She kept a low profile",
+    "direct_translation": "அவள் குறைந்த சுயவிவரம் வைத்தாள்",
+    "correct_translation": "அவள் கவனத்திற்கு வராமல் இருந்தாள்",
+    "actual_meaning": "She avoided attention",
+    "simple_version": "She stayed unnoticed"
+  },
+  {
+    "sentence": "He was left in the dark",
+    "direct_translation": "அவர் இருளில் விடப்பட்டார்",
+    "correct_translation": "அவருக்கு எதுவும் தெரிவிக்கப்படவில்லை",
+    "actual_meaning": "He was not informed",
+    "simple_version": "He wasn’t told"
+  },
+  {
+    "sentence": "She went the extra mile",
+    "direct_translation": "அவள் கூடுதல் மைல் சென்றாள்",
+    "correct_translation": "அவள் எதிர்பார்ப்பை விட அதிகமாக முயற்சி செய்தாள்",
+    "actual_meaning": "She put in extra effort",
+    "simple_version": "She worked extra"
+  },
+  {
+    "sentence": "He blew things out of proportion",
+    "direct_translation": "அவர் விஷயங்களை பெரிதாக்கினார்",
+    "correct_translation": "அவர் விஷயங்களை தேவையில்லாமல் மிகைப்படுத்தினார்",
+    "actual_meaning": "He exaggerated",
+    "simple_version": "He exaggerated"
+  },
+  {
+    "sentence": "She held her ground",
+    "direct_translation": "அவள் தன் நிலையை பிடித்தாள்",
+    "correct_translation": "அவள் தன் முடிவில் உறுதியாக இருந்தாள்",
+    "actual_meaning": "She refused to change her decision",
+    "simple_version": "She stood firm"
+  },
+  {
+    "sentence": "He got cold feet",
+    "direct_translation": "அவருக்கு குளிர்ந்த கால்கள் வந்தன",
+    "correct_translation": "அவருக்கு கடைசி நேரத்தில் பயம் வந்துவிட்டது",
+    "actual_meaning": "He became afraid at the last moment",
+    "simple_version": "He got scared"
+  },
+  {
+    "sentence": "She kept her cards close",
+    "direct_translation": "அவள் தன் சீட்டுகளை அருகில் வைத்தாள்",
+    "correct_translation": "அவள் தன் திட்டங்களை வெளிப்படுத்தவில்லை",
+    "actual_meaning": "She didn’t reveal her plans",
+    "simple_version": "She hid plans"
+  },
+  {
+    "sentence": "He jumped to conclusions",
+    "direct_translation": "அவர் முடிவுகளுக்கு தாவினார்",
+    "correct_translation": "அவர் போதுமான தகவல் இல்லாமல் உடனே முடிவெடுத்தார்",
+    "actual_meaning": "He assumed too quickly",
+    "simple_version": "He assumed fast"
+  },
+  {
+    "sentence": "She broke the silence",
+    "direct_translation": "அவள் அமைதியை உடைத்தாள்",
+    "correct_translation": "அவள் நீண்ட நேர அமைதிக்குப் பிறகு பேச ஆரம்பித்தாள்",
+    "actual_meaning": "She finally spoke",
+    "simple_version": "She spoke finally"
+  },
+  {
+    "sentence": "He let his guard down",
+    "direct_translation": "அவர் பாதுகாப்பை விட்டார்",
+    "correct_translation": "அவர் உணர்ச்சிப்பூர்வமாக தளர்ந்து திறந்துவிட்டார்",
+    "actual_meaning": "He became emotionally open",
+    "simple_version": "He opened up"
+  },
+  {
+    "sentence": "She turned a blind eye",
+    "direct_translation": "அவள் கண்ணை மூடியாள்",
+    "correct_translation": "அவள் தெரிந்தே அதை கவனிக்காமல் விட்டாள்",
+    "actual_meaning": "She ignored intentionally",
+    "simple_version": "She ignored it"
+  },
+  {
+    "sentence": "He felt out of place",
+    "direct_translation": "அவர் இடம் தவறியதாக உணர்ந்தார்",
+    "correct_translation": "அவர் அந்த சூழலில் வசதியாக இல்லை என்று உணர்ந்தார்",
+    "actual_meaning": "He didn’t feel comfortable",
+    "simple_version": "He felt uncomfortable"
+  },
+  {
+    "sentence": "She kept her chin up",
+    "direct_translation": "அவள் தன் தாடையை உயர வைத்தாள்",
+    "correct_translation": "அவள் மனவலிமையுடன் நேர்மறையாக இருந்தாள்",
+    "actual_meaning": "She stayed positive",
+    "simple_version": "She stayed strong"
+  },
+  {
+    "sentence": "He read the room",
+    "direct_translation": "அவர் அறையை படித்தார்",
+    "correct_translation": "அவர் அந்த சூழ்நிலையை சரியாக புரிந்துகொண்டார்",
+    "actual_meaning": "He understood the situation",
+    "simple_version": "He understood the mood"
+  },
+  {
+    "sentence": "She hit the nail on the head",
+    "direct_translation": "அவள் ஆணியை தலைப்பகுதியில் அடித்தாள்",
+    "correct_translation": "அவள் சரியான விஷயத்தை துல்லியமாக சொன்னாள்",
+    "actual_meaning": "She was exactly right",
+    "simple_version": "She was correct"
+  },
+  {
+    "sentence": "He was at his wit’s end",
+    "direct_translation": "அவர் அறிவின் முடிவில் இருந்தார்",
+    "correct_translation": "அவர் என்ன செய்வது என்று தெரியாமல் தவித்தார்",
+    "actual_meaning": "He didn’t know what to do",
+    "simple_version": "He was confused"
+  },
+  {
+    "sentence": "She stayed under the radar",
+    "direct_translation": "அவள் ரேடார் கீழே இருந்தாள்",
+    "correct_translation": "அவள் கவனத்திற்கு வராமல் இருந்தாள்",
+    "actual_meaning": "She avoided attention",
+    "simple_version": "She stayed unnoticed"
+  },
+  {
+    "sentence": "He crossed paths with her",
+    "direct_translation": "அவர் அவளுடன் பாதையை கடந்து சென்றார்",
+    "correct_translation": "அவர் அவளை தற்செயலாக சந்தித்தார்",
+    "actual_meaning": "He met her by chance",
+    "simple_version": "They met unexpectedly"
+  },
+  {
+    "sentence": "She stuck to her guns",
+    "direct_translation": "அவள் தன் துப்பாக்கியை பிடித்தாள்",
+    "correct_translation": "அவள் தன் நிலைப்பாட்டை மாற்றவில்லை",
+    "actual_meaning": "She refused to change her stance",
+    "simple_version": "She didn’t change"
+  },
+  {
+    "sentence": "He felt the pressure mounting",
+    "direct_translation": "அவர் அழுத்தம் அதிகரிப்பதை உணர்ந்தார்",
+    "correct_translation": "அவருக்கு மன அழுத்தம் தொடர்ந்து அதிகரிப்பதை உணர்ந்தார்",
+    "actual_meaning": "Stress kept increasing",
+    "simple_version": "Stress increased"
+  },
+  {
+    "sentence": "She went off track",
+    "direct_translation": "அவள் பாதையை விட்டு சென்றாள்",
+    "correct_translation": "அவள் தன் இலக்கிலிருந்து கவனம் சிதறினாள்",
+    "actual_meaning": "She lost focus",
+    "simple_version": "She lost focus"
+  },
+  {
+    "sentence": "He stayed in his lane",
+    "direct_translation": "அவர் தன் வழியில் இருந்தார்",
+    "correct_translation": "அவர் பிறர் விஷயங்களில் தலையிடவில்லை",
+    "actual_meaning": "He didn’t interfere",
+    "simple_version": "He didn’t interfere"
+  },
+  {
+    "sentence": "She let things slide",
+    "direct_translation": "அவள் விஷயங்களை வழுக்க விட்டாள்",
+    "correct_translation": "அவள் சிறிய விஷயங்களை கவனிக்காமல் விட்டாள்",
+    "actual_meaning": "She ignored small issues",
+    "simple_version": "She ignored it"
+  }
+
+]
